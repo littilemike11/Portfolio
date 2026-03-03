@@ -1,9 +1,27 @@
 import titleScreenBg from "../assets/titleScreenBg.png";
 import gilderWebsite from "../assets/gilderWebsite.jpg";
 import mindCareWebsite from "../assets/mindCareWebsite.jpg";
+import thesaveroom from "../assets/thesaveroom.JPG"
 import SectionHeader from "./SectionHeader";
 export default function WebProjects() {
   const projects = [
+    {
+      projectName: "The Save Room",
+      websiteLink: "https://www.thesaveroom.co/",
+      githubLink: "https://github.com/littilemike11/My-Games-List/tree/main/frontend",
+      time: "May 2025 - Current",
+      summary:
+        "The Save Room is a community hub for gamers, by gamers. It’s your personal space to log, track, rate, review, and discuss games, discover new titles, create lists, and explore passionate game criticism and discussions. Think of it as the gaming equivalent of MyAnimeList, GoodReads, or Letterboxd—a one stop shop for all things gaming.",
+      preview: thesaveroom,
+      tools: [
+        "Next.js",
+        "Tailwind.css",
+        "Daisy UI",
+        "TypeScript",
+        "Supabase",
+        "Vercel",
+      ],
+    },
     {
       projectName: "The Restaurant at Gilder Website",
       websiteLink: "https://the-restaurant-at-gilder.netlify.app/",
