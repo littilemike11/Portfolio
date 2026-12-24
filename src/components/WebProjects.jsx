@@ -2,8 +2,29 @@ import titleScreenBg from "../assets/titleScreenBg.png";
 import gilderWebsite from "../assets/gilderWebsite.jpg";
 import mindCareWebsite from "../assets/mindCareWebsite.jpg";
 import SectionHeader from "./SectionHeader";
+import property_billing from "../assets/property_billing.mov";
+
 export default function WebProjects() {
   const projects = [
+    {
+      projectName: "Property Bill Automation",
+      websiteLink: "",
+      githubLink: "https://github.com/kervcodes/cohort-team-2026-dsd-mighty",
+      time: "November - December 2026",
+      summary:
+        "6 week ago, we were presented with an industry level problem - payment management. Businesses with numerous properties had to dedicate precious company time paying bills every month. Our solution- A Property Bill Automation website. We designed it such that ai can ease process from bill intake to payment, while still ensuring a person is aware of each step along the way and can jump in the loop if any issues occur.",
+      preview: "",
+      video: property_billing,
+      tools: [
+        "Next.js",
+        "Tailwind.css",
+        "Supabase",
+        "FastApi",
+        "Jira",
+        "Vercel",
+        "Anthropic",
+      ],
+    },
     {
       projectName: "The Restaurant at Gilder Website",
       websiteLink: "https://the-restaurant-at-gilder.netlify.app/",
@@ -58,8 +79,6 @@ export default function WebProjects() {
   return (
     <>
       <section id="projects">
-
-
         <div className="text-base leading-7 ">
           {/* <h3 className="sticky top-0 bg-opacity-80 backdrop-blur-md rounded-b-lg py-1 mt-12 text-3xl font-semibold tracking-tight sm:text-3xl">
             Projects
@@ -95,11 +114,22 @@ export default function WebProjects() {
                       Github
                     </a>
                   </figcaption>
-                  <img
-                    src={project.preview}
-                    className="w-full"
-                    alt="image of project"
-                  />
+                  {project.preview && (
+                    <img
+                      src={project.preview}
+                      className="w-full"
+                      alt="image of project"
+                    />
+                  )}
+                  {project.video && (
+                    <video
+                      controls="controls"
+                      name="Property Bill Automation demo"
+                    >
+                      <source src={project.video}></source>
+                    </video>
+                  )}
+
                   <figcaption>{project.summary}</figcaption>
                 </figure>
                 <ul className="flex flex-wrap mt-4 justify-center gap-2">
